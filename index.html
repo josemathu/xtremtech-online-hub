@@ -210,7 +210,12 @@ footer p{font-size:11px;color:#c5d9ed}
  </div>
 
  <div class="panel">
-  <h3>📨 All Customer Orders</h3>
+  <h3>📱 M-Pesa Payment Settings</h3>
+  <p>Enter the M-Pesa number customers should use for payments.</p>
+  <label>Your M-Pesa Number</label>
+  <input id="mpesaNumber" type="tel" placeholder="e.g. 07XXXXXXXX">
+  <button class="btn" onclick="savePaymentSettings()">Save M-Pesa Number</button>
+</div>
   <div id="allOrders"><p class="muted">Loading orders...</p></div>
  </div>
 
