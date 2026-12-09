@@ -392,8 +392,10 @@ async function updateDashboard(user){
    await loadOpportunities();
    await loadPayments();
   }else{
-   await loadOrders();
-   await loadPayments();
+    await loadOrders();
+    await loadPayments();
+    await loadOpportunities();
+
   }
  }catch(e){errorMessage(e);}
 }
