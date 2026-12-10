@@ -6,65 +6,162 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#087de0">
 <title>Xtremtech Online Hub</title>
+
 <style>
-:root {
- --blue:#087de0;--sky:#35b9f5;--navy:#092b50;
- --bg:#f1f8ff;--white:#fff;--text:#17324d;
- --muted:#71849a;--border:#dceafa;
+:root{
+ --blue:#087de0;
+ --sky:#35b9f5;
+ --navy:#092b50;
+ --bg:#f1f8ff;
+ --white:#fff;
+ --text:#17324d;
+ --muted:#71849a;
+ --border:#dceafa;
 }
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text)}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:var(--bg);
+ color:var(--text);
+}
 button,input,textarea,select{font:inherit}
 button{cursor:pointer}
-header{background:white;padding:13px 5%;display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:0;z-index:5;box-shadow:0 2px 10px #092b5010}
+header{
+ background:white;
+ padding:13px 5%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:10px;
+ position:sticky;
+ top:0;
+ z-index:5;
+ box-shadow:0 2px 10px #092b5010;
+}
 .brand{display:flex;align-items:center;gap:10px}
-.logo{height:43px;width:43px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--sky),var(--blue),var(--navy));color:white;font-weight:bold;border:3px solid #d9f1ff}
+.logo{
+ height:43px;width:43px;border-radius:50%;
+ display:grid;place-items:center;
+ background:linear-gradient(135deg,var(--sky),var(--blue),var(--navy));
+ color:white;font-weight:bold;
+ border:3px solid #d9f1ff;
+}
 .brand h2{font-size:17px;margin:0;color:var(--navy)}
 .brand small{font-size:10px;color:var(--muted)}
 nav{display:flex;gap:12px;flex-wrap:wrap}
-nav a{font-size:12px;text-decoration:none;color:var(--navy);font-weight:bold}
+nav a{
+ font-size:12px;text-decoration:none;
+ color:var(--navy);font-weight:bold;
+}
 main{max-width:1050px;margin:auto;padding:18px 14px 45px}
-.hero{padding:30px 22px;border-radius:20px;background:linear-gradient(130deg,#087de0,#35b9f5,#79d9ff);color:white}
+.hero{
+ padding:30px 22px;border-radius:20px;
+ background:linear-gradient(130deg,#087de0,#35b9f5,#79d9ff);
+ color:white;
+}
 .hero h1{font-size:29px;line-height:1.2;margin:10px 0}
 .hero p{font-size:14px;max-width:550px}
-.tag{font-size:11px;background:#ffffff30;padding:6px 11px;border-radius:20px}
+.tag{
+ font-size:11px;background:#ffffff30;
+ padding:6px 11px;border-radius:20px;
+}
 .section{margin-top:27px}
-.heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}
+.heading{
+ display:flex;justify-content:space-between;
+ align-items:center;gap:10px;margin-bottom:13px;
+}
 .heading h2{font-size:19px;color:var(--navy);margin:0}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.card,.panel{background:white;border:1px solid var(--border);border-radius:15px;padding:15px;margin-bottom:12px}
-.card h3,.panel h3{font-size:14px;color:var(--navy);margin:8px 0}
-.card p,.panel p{font-size:12px;color:var(--muted);line-height:1.5}
-.emoji{width:45px;height:45px;border-radius:50%;background:#e5f5ff;display:grid;place-items:center;font-size:22px}
-.btn{background:var(--blue);color:white;border:0;border-radius:9px;padding:11px 15px;font-weight:bold;font-size:12px}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:12px;
+}
+.card,.panel{
+ background:white;border:1px solid var(--border);
+ border-radius:15px;padding:15px;margin-bottom:12px;
+}
+.card h3,.panel h3{
+ font-size:14px;color:var(--navy);margin:8px 0;
+}
+.card p,.panel p{
+ font-size:12px;color:var(--muted);line-height:1.5;
+}
+.emoji{
+ width:45px;height:45px;border-radius:50%;
+ background:#e5f5ff;display:grid;
+ place-items:center;font-size:22px;
+}
+.btn{
+ background:var(--blue);color:white;border:0;
+ border-radius:9px;padding:11px 15px;
+ font-weight:bold;font-size:12px;margin:3px 2px;
+}
 .btn.secondary{background:#e8f4ff;color:var(--blue)}
 .btn.dark{background:var(--navy)}
 .btn.danger{background:#bd3030}
-input,textarea,select{width:100%;padding:12px;border:1px solid var(--border);border-radius:9px;background:white;color:var(--text);margin:6px 0 12px}
+input,textarea,select{
+ width:100%;padding:12px;
+ border:1px solid var(--border);
+ border-radius:9px;background:white;
+ color:var(--text);margin:6px 0 12px;
+}
 textarea{min-height:85px;resize:vertical}
 label{font-size:12px;font-weight:bold;color:var(--navy)}
 .form{max-width:480px;margin:auto}
 .hidden{display:none!important}
 .muted{font-size:12px;color:var(--muted)}
-.status{padding:5px 9px;border-radius:20px;background:#e8f5ff;color:var(--blue);font-size:11px;display:inline-block}
-.notice{background:#fff6df;border:1px solid #f2dfb0;color:#77551b;padding:13px;border-radius:10px;font-size:12px;margin:12px 0}
-footer{background:#071f3a;color:white;text-align:center;padding:27px 12px}
+.status{
+ padding:5px 9px;border-radius:20px;
+ background:#e8f5ff;color:var(--blue);
+ font-size:11px;display:inline-block;
+}
+.notice{
+ background:#fff6df;border:1px solid #f2dfb0;
+ color:#77551b;padding:13px;border-radius:10px;
+ font-size:12px;margin:12px 0;
+}
+footer{
+ background:#071f3a;color:white;
+ text-align:center;padding:27px 12px;
+}
 footer p{font-size:11px;color:#c5d9ed}
-#message{padding:12px;border-radius:9px;margin:12px 0;font-size:12px;display:none;white-space:pre-wrap}
+#message{
+ padding:12px;border-radius:9px;
+ margin:12px 0;font-size:12px;
+ display:none;white-space:pre-wrap;
+}
 #message.ok{display:block;background:#e6f8ec;color:#176438}
 #message.error{display:block;background:#fff0f0;color:#9c2929}
 .list-item{padding:13px 0;border-bottom:1px solid var(--border)}
 .list-item:last-child{border:0}
-@media(min-width:650px){main{padding:28px 24px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding:45px}.hero h1{font-size:38px}}
-@media(max-width:480px){nav{gap:8px}nav a{font-size:10px}.brand h2{font-size:14px}}
+.payment-box{
+ background:#f1f8ff;border:1px solid #c9e7ff;
+ border-radius:10px;padding:12px;margin-top:12px;
+}
+@media(min-width:650px){
+ main{padding:28px 24px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hero{padding:45px}
+ .hero h1{font-size:38px}
+}
+@media(max-width:480px){
+ nav{gap:8px}
+ nav a{font-size:10px}
+ .brand h2{font-size:14px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
  <div class="brand">
   <div class="logo">XT</div>
-  <div><h2>Xtremtech</h2><small>ONLINE HUB</small></div>
+  <div>
+   <h2>Xtremtech</h2>
+   <small>ONLINE HUB</small>
+  </div>
  </div>
  <nav>
   <a href="#home">Home</a>
@@ -82,39 +179,89 @@ footer p{font-size:11px;color:#c5d9ed}
  <span class="tag">WELCOME TO XTREMTECH ONLINE HUB</span>
  <h1>Connecting Opportunities.<br>Creating Income.</h1>
  <p>Discover digital services, online earning opportunities, business solutions and practical skills in one place.</p>
- <a href="#services"><button class="btn secondary">Explore Services →</button></a>
+ <a href="#services">
+  <button class="btn secondary">Explore Services →</button>
+ </a>
 </section>
 
 <!-- PUBLIC SECTIONS -->
+
 <div id="publicArea">
 
 <section class="section" id="services">
- <div class="heading"><h2>💻 Digital Services</h2></div>
+ <div class="heading">
+  <h2>💻 Digital Services</h2>
+ </div>
+
  <div class="grid">
-  <div class="card"><div class="emoji">📝</div><h3>CV & Application Writing</h3><p>Professional CVs and application assistance.</p><button class="btn" onclick="chooseService('CV & Application Writing')">Request Service</button></div>
-  <div class="card"><div class="emoji">⌨️</div><h3>Typing & Data Entry</h3><p>Document typing and spreadsheet work.</p><button class="btn" onclick="chooseService('Typing & Data Entry')">Request Service</button></div>
-  <div class="card"><div class="emoji">🎨</div><h3>Graphic Design</h3><p>Posters, flyers and invitations.</p><button class="btn" onclick="chooseService('Graphic Design')">Request Service</button></div>
-  <div class="card"><div class="emoji">🌐</div><h3>Website Creation</h3><p>Websites for businesses and individuals.</p><button class="btn" onclick="chooseService('Website Creation')">Request Service</button></div>
-  <div class="card"><div class="emoji">📱</div><h3>Online Applications</h3><p>Guidance with online forms and applications.</p><button class="btn" onclick="chooseService('Online Applications')">Request Service</button></div>
-  <div class="card"><div class="emoji">📣</div><h3>Social Media Services</h3><p>Content creation and business promotion.</p><button class="btn" onclick="chooseService('Social Media Services')">Request Service</button></div>
+  <div class="card">
+   <div class="emoji">📝</div>
+   <h3>CV & Application Writing</h3>
+   <p>Professional CVs and application assistance.</p>
+   <button class="btn" onclick="chooseService('CV & Application Writing')">Request Service</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">⌨️</div>
+   <h3>Typing & Data Entry</h3>
+   <p>Document typing and spreadsheet work.</p>
+   <button class="btn" onclick="chooseService('Typing & Data Entry')">Request Service</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🎨</div>
+   <h3>Graphic Design</h3>
+   <p>Posters, flyers and invitations.</p>
+   <button class="btn" onclick="chooseService('Graphic Design')">Request Service</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🌐</div>
+   <h3>Website Creation</h3>
+   <p>Websites for businesses and individuals.</p>
+   <button class="btn" onclick="chooseService('Website Creation')">Request Service</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">📱</div>
+   <h3>Online Applications</h3>
+   <p>Guidance with online forms and applications.</p>
+   <button class="btn" onclick="chooseService('Online Applications')">Request Service</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">📣</div>
+   <h3>Social Media Services</h3>
+   <p>Content creation and business promotion.</p>
+   <button class="btn" onclick="chooseService('Social Media Services')">Request Service</button>
+  </div>
  </div>
 </section>
 
 <section class="section" id="opportunities">
- <div class="heading"><h2>💰 Online Earning Opportunities</h2></div>
+ <div class="heading">
+  <h2>💰 Online Earning Opportunities</h2>
+ </div>
+
  <div id="opportunityList" class="grid">
   <div class="card"><div class="emoji">🌍</div><h3>Freelancing</h3><p>Offer your skills to clients.</p></div>
   <div class="card"><div class="emoji">📊</div><h3>Microtasks</h3><p>Explore small online tasks.</p></div>
-  <div class="card"><div class="emoji">📋</div><h3>Online Surveys</h3><p>Discover research participation opportunities.</p></div>
+  <div class="card"><div class="emoji">📋</div><h3>Online Surveys</h3><p>Discover research opportunities.</p></div>
   <div class="card"><div class="emoji">🔗</div><h3>Affiliate Marketing</h3><p>Promote products for eligible commissions.</p></div>
   <div class="card"><div class="emoji">🏠</div><h3>Remote Work</h3><p>Explore work-from-home opportunities.</p></div>
   <div class="card"><div class="emoji">📦</div><h3>Digital Products</h3><p>Create and sell downloadable products.</p></div>
  </div>
- <div class="notice">Always verify opportunities and payment terms. Never pay someone who promises guaranteed online earnings.</div>
+
+ <div class="notice">
+  Always verify opportunities and payment terms. Never pay someone who promises guaranteed online earnings.
+ </div>
 </section>
 
 <section class="section">
- <div class="heading"><h2>🛍️ Marketplace & Business</h2></div>
+ <div class="heading">
+  <h2>🛍️ Marketplace & Business</h2>
+ </div>
+
  <div class="grid">
   <div class="card"><div class="emoji">🛒</div><h3>Buy & Sell</h3><p>Showcase products and services.</p></div>
   <div class="card"><div class="emoji">📢</div><h3>Business Advertising</h3><p>Promote your business to customers.</p></div>
@@ -122,11 +269,15 @@ footer p{font-size:11px;color:#c5d9ed}
   <div class="card"><div class="emoji">💼</div><h3>Jobs & Careers</h3><p>Explore employment and freelance opportunities.</p></div>
  </div>
 </section>
+
 </div>
 
-<!-- ACCOUNT AREA -->
+<!-- CUSTOMER ACCOUNT -->
+
 <section class="section" id="account">
- <div class="heading"><h2>🔐 Customer Account</h2></div>
+ <div class="heading">
+  <h2>🔐 Customer Account</h2>
+ </div>
 
  <div id="authArea" class="panel form">
   <h3>Welcome to Xtremtech</h3>
@@ -136,10 +287,13 @@ footer p{font-size:11px;color:#c5d9ed}
    <h3>📝 Create Account</h3>
    <label>Full Name</label>
    <input id="regName" placeholder="Enter your full name" autocomplete="name">
+
    <label>Email Address</label>
    <input id="regEmail" type="email" placeholder="Email address" autocomplete="email">
+
    <label>Password</label>
    <input id="regPassword" type="password" placeholder="At least 6 characters" autocomplete="new-password">
+
    <button class="btn" style="width:100%" onclick="register()">Create Account</button>
    <p class="muted">Already registered? <a href="#" onclick="showLogin();return false">Sign in</a></p>
   </div>
@@ -148,27 +302,38 @@ footer p{font-size:11px;color:#c5d9ed}
    <h3>🔑 Sign In</h3>
    <label>Email Address</label>
    <input id="loginEmail" type="email" placeholder="Email address" autocomplete="email">
+
    <label>Password</label>
    <input id="loginPassword" type="password" placeholder="Your password" autocomplete="current-password">
+
    <button class="btn" style="width:100%" onclick="login()">Sign In</button>
    <p class="muted"><a href="#" onclick="resetPassword();return false">Forgot password?</a></p>
    <p class="muted">New here? <a href="#" onclick="showRegister();return false">Create account</a></p>
   </div>
-  <div class="notice">Your account is personal. Never share your password or email verification links.</div>
+
+  <div class="notice">
+   Your account is personal. Never share your password or email verification links.
+  </div>
  </div>
 
  <div id="customerArea" class="hidden">
+
   <div class="panel">
    <h3>Welcome, <span id="customerName">Customer</span> 👋</h3>
    <p id="customerEmail"></p>
    <span id="emailStatus" class="status"></span>
-   <p id="verifyNote" class="notice hidden">Verify your email before using all account features. Check your inbox or spam folder.</p>
+
+   <p id="verifyNote" class="notice hidden">
+    Verify your email before using all account features. Check your inbox or spam folder.
+   </p>
+
    <button id="verifyBtn" class="btn secondary hidden" onclick="checkVerification()">I've verified my email</button>
    <button class="btn dark" onclick="logout()">Sign Out</button>
   </div>
 
   <div id="orderForm" class="panel">
    <h3>📨 Request a Service</h3>
+
    <label>Select Service</label>
    <select id="serviceChoice">
     <option value="">Choose a service</option>
@@ -180,8 +345,10 @@ footer p{font-size:11px;color:#c5d9ed}
     <option>Social Media Services</option>
     <option>Other Enquiry</option>
    </select>
+
    <label>Describe what you need</label>
    <textarea id="serviceDetails" placeholder="Explain your request, requirements and deadline..."></textarea>
+
    <button class="btn" onclick="submitOrder()">Submit Service Request</button>
   </div>
 
@@ -196,37 +363,56 @@ footer p{font-size:11px;color:#c5d9ed}
    <div id="myPayments"><p class="muted">No payment records loaded.</p></div>
    <button class="btn secondary" onclick="loadPayments()">Refresh Payments</button>
   </div>
+
  </div>
 </section>
 
-<!-- ADMIN AREA -->
+<!-- ADMIN DASHBOARD -->
+
 <section id="adminArea" class="section hidden">
- <div class="heading"><h2>👑 Administrator Dashboard</h2><span class="status">ADMIN</span></div>
- <div class="panel">
-  <h3>Xtremtech Business Control Centre</h3>
-  <p>Signed in as <b>xtremtech1@gmail.com</b></p>
-  <p>Manage service requests, publish opportunities and maintain payment records.</p>
-  <button class="btn secondary" onclick="loadOrders()">Refresh Orders</button>
+
+ <div class="heading">
+  <h2>👑 Administrator Dashboard</h2>
+  <span class="status">ADMIN</span>
  </div>
 
  <div class="panel">
+  <h3>Xtremtech Business Control Centre</h3>
+  <p>Signed in as <b>xtremtech1@gmail.com</b></p>
+  <p>Manage service requests, opportunities and customer payments.</p>
+  <button class="btn secondary" onclick="loadOrders()">Refresh Orders</button>
+ </div>
+
+ <!-- M-PESA SETTINGS -->
+
+ <div class="panel">
   <h3>📱 M-Pesa Payment Settings</h3>
-  <p>Enter the M-Pesa number customers should use for payments.</p>
+  <p>Enter the personal M-Pesa number customers should use for payments.</p>
+
   <label>Your M-Pesa Number</label>
   <input id="mpesaNumber" type="tel" placeholder="e.g. 07XXXXXXXX">
+
   <button class="btn" onclick="savePaymentSettings()">Save M-Pesa Number</button>
-</div>
+  <p class="muted">Only the administrator can change this number.</p>
+ </div>
+
+ <div class="panel">
+  <h3>📨 All Customer Orders</h3>
   <div id="allOrders"><p class="muted">Loading orders...</p></div>
  </div>
 
  <div class="panel">
   <h3>📢 Publish an Opportunity</h3>
+
   <label>Opportunity Title</label>
   <input id="oppTitle" placeholder="Enter opportunity title">
+
   <label>Description</label>
   <textarea id="oppDescription" placeholder="Explain the opportunity and eligibility..."></textarea>
+
   <label>Application or information link (optional)</label>
   <input id="oppLink" type="url" placeholder="https://...">
+
   <button class="btn" onclick="publishOpportunity()">Publish Opportunity</button>
  </div>
 
@@ -235,15 +421,30 @@ footer p{font-size:11px;color:#c5d9ed}
   <div id="adminOpportunities"></div>
  </div>
 
+ <!-- CUSTOMER PAYMENT SUBMISSIONS -->
+
  <div class="panel">
-  <h3>💳 Record a Payment</h3>
-  <p>For administrator-entered payment records. This does not verify M-Pesa transactions automatically.</p>
+  <h3>🔎 Customer Payment Verification</h3>
+  <p>Check each transaction in your M-Pesa messages or statement before confirming it.</p>
+  <div id="paymentSubmissions">
+   <p class="muted">No submissions loaded.</p>
+  </div>
+  <button class="btn secondary" onclick="loadPaymentSubmissions()">Refresh Submissions</button>
+ </div>
+
+ <div class="panel">
+  <h3>💳 Record a Payment Manually</h3>
+  <p>This is for administrator-entered payment records. It does not automatically verify M-Pesa transactions.</p>
+
   <label>Customer Firebase UID</label>
   <input id="payCustomer" placeholder="Customer UID">
+
   <label>Amount (KSh)</label>
   <input id="payAmount" type="number" min="1" placeholder="Amount">
+
   <label>M-Pesa reference</label>
   <input id="payReference" placeholder="Transaction reference">
+
   <button class="btn" onclick="recordPayment()">Save Payment Record</button>
  </div>
 
@@ -252,6 +453,7 @@ footer p{font-size:11px;color:#c5d9ed}
   <div id="allPayments"></div>
   <button class="btn secondary" onclick="loadPayments()">Refresh Payments</button>
  </div>
+
 </section>
 
 </main>
@@ -264,36 +466,62 @@ footer p{font-size:11px;color:#c5d9ed}
 </footer>
 
 <script type="module">
-import { initializeApp } from
- "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+import {initializeApp} from
+"https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 
 import {
- getAuth,createUserWithEmailAndPassword,signInWithEmailAndPassword,
- sendEmailVerification,sendPasswordResetEmail,signOut,onAuthStateChanged,
- reload,getIdToken
+ getAuth,
+ createUserWithEmailAndPassword,
+ signInWithEmailAndPassword,
+ sendEmailVerification,
+ sendPasswordResetEmail,
+ signOut,
+ onAuthStateChanged,
+ reload,
+ getIdToken
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 
 import {
- getFirestore,doc,setDoc,getDoc,collection,addDoc,getDocs,
- query,where,serverTimestamp,updateDoc
+ getFirestore,
+ doc,
+ setDoc,
+ getDoc,
+ collection,
+ addDoc,
+ getDocs,
+ query,
+ where,
+ serverTimestamp,
+ updateDoc,
+ deleteDoc
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
+
+/* FIREBASE CONFIGURATION */
+
 const firebaseConfig = {
- apiKey: "AIzaSyCgRm2Tq6TH5KBhRZPo8hVg1h-_CstCVxI",
- authDomain: "xtremtech-online-hub.firebaseapp.com",
- projectId: "xtremtech-online-hub",
- storageBucket: "xtremtech-online-hub.firebasestorage.app",
- messagingSenderId: "229968763646",
- appId: "1:229968763646:web:99a7b34bc3e1a8685a23af",
- measurementId: "G-N38NSWH9QJ"
+ apiKey:"AIzaSyCgRm2Tq6TH5KBhRZPo8hVg1h-_CstCVxI",
+ authDomain:"xtremtech-online-hub.firebaseapp.com",
+ projectId:"xtremtech-online-hub",
+ storageBucket:"xtremtech-online-hub.firebasestorage.app",
+ messagingSenderId:"229968763646",
+ appId:"1:229968763646:web:99a7b34bc3e1a8685a23af",
+ measurementId:"G-N38NSWH9QJ"
 };
 
 const app=initializeApp(firebaseConfig);
 const auth=getAuth(app);
 const db=getFirestore(app);
+
 const ADMIN_EMAIL="xtremtech1@gmail.com";
+
 let currentUser=null;
 let admin=false;
+let paymentNumber="";
+
+
+/* GENERAL FUNCTIONS */
 
 function message(text,type="ok"){
  const el=document.getElementById("message");
@@ -302,8 +530,10 @@ function message(text,type="ok"){
  el.style.display="block";
  window.scrollTo({top:0,behavior:"smooth"});
 }
+
 function errorMessage(e){
  console.error(e);
+
  const messages={
   "auth/email-already-in-use":"This email is already registered. Please sign in.",
   "auth/invalid-email":"Please enter a valid email address.",
@@ -312,133 +542,246 @@ function errorMessage(e){
   "auth/network-request-failed":"Network problem. Check your internet connection.",
   "permission-denied":"Firebase denied this operation. Please check the security rules."
  };
+
  message(messages[e.code]||e.message||"Something went wrong. Please try again.","error");
 }
+
+function safe(value){
+ return String(value??"").replace(/[&<>"']/g,c=>({
+  "&":"&amp;",
+  "<":"&lt;",
+  ">":"&gt;",
+  '"':"&quot;",
+  "'":"&#39;"
+ })[c]);
+}
+
+
+/* ACCOUNT FORMS */
+
 window.showLogin=()=>{
  document.getElementById("registerForm").classList.add("hidden");
  document.getElementById("loginForm").classList.remove("hidden");
 };
+
 window.showRegister=()=>{
  document.getElementById("loginForm").classList.add("hidden");
  document.getElementById("registerForm").classList.remove("hidden");
 };
 
+
+/* REGISTRATION */
+
 window.register=async()=>{
  const name=document.getElementById("regName").value.trim();
  const email=document.getElementById("regEmail").value.trim().toLowerCase();
  const password=document.getElementById("regPassword").value;
+
  if(!name||!email||password.length<6){
-  message("Enter your name, valid email and a password of at least 6 characters.","error");return;
+  message("Enter your name, valid email and a password of at least 6 characters.","error");
+  return;
  }
+
  try{
   const result=await createUserWithEmailAndPassword(auth,email,password);
+
   await setDoc(doc(db,"users",result.user.uid),{
-   name:name,email:email,role:email===ADMIN_EMAIL?"admin":"customer",
+   name:name,
+   email:email,
+   role:email===ADMIN_EMAIL?"admin":"customer",
    createdAt:serverTimestamp()
   });
+
   await sendEmailVerification(result.user);
+
   message("Account created! A verification email has been sent. Open the link in your email, then return here and sign in.");
- }catch(e){errorMessage(e);}
+
+ }catch(e){
+  errorMessage(e);
+ }
 };
+
+
+/* SIGN IN */
 
 window.login=async()=>{
  const email=document.getElementById("loginEmail").value.trim().toLowerCase();
  const password=document.getElementById("loginPassword").value;
- if(!email||!password){message("Enter your email and password.","error");return;}
+
+ if(!email||!password){
+  message("Enter your email and password.","error");
+  return;
+ }
+
  try{
   await signInWithEmailAndPassword(auth,email,password);
   message("Sign-in successful.");
- }catch(e){errorMessage(e);}
+ }catch(e){
+  errorMessage(e);
+ }
 };
+
+
+/* PASSWORD RESET */
 
 window.resetPassword=async()=>{
  const email=document.getElementById("loginEmail").value.trim();
- if(!email){message("Enter your email in the sign-in box first.","error");return;}
+
+ if(!email){
+  message("Enter your email in the sign-in box first.","error");
+  return;
+ }
+
  try{
   await sendPasswordResetEmail(auth,email);
   message("Password reset email sent. Check your inbox.");
- }catch(e){errorMessage(e);}
+ }catch(e){
+  errorMessage(e);
+ }
 };
 
+
+/* SIGN OUT */
+
 window.logout=async()=>{
- try{await signOut(auth);message("You have signed out.");}
- catch(e){errorMessage(e);}
+ try{
+  await signOut(auth);
+  message("You have signed out.");
+ }catch(e){
+  errorMessage(e);
+ }
 };
+
+
+/* EMAIL VERIFICATION */
 
 window.checkVerification=async()=>{
  try{
   await reload(auth.currentUser);
   await getIdToken(auth.currentUser,true);
+
   if(auth.currentUser.emailVerified){
-   message("Email verified successfully. Your account has been refreshed.");
+   message("Email verified successfully.");
    await updateDashboard(auth.currentUser);
   }else{
    message("Email is not verified yet. Open the verification link in your inbox first.","error");
   }
- }catch(e){errorMessage(e);}
+ }catch(e){
+  errorMessage(e);
+ }
 };
 
+
+/* DASHBOARD */
+
 async function updateDashboard(user){
+
  currentUser=user;
- admin=user.email?.toLowerCase()===ADMIN_EMAIL && user.emailVerified===true;
+
+ admin=user.email?.toLowerCase()===ADMIN_EMAIL
+  && user.emailVerified===true;
+
  document.getElementById("authArea").classList.add("hidden");
  document.getElementById("customerArea").classList.remove("hidden");
+
  document.getElementById("customerEmail").textContent=user.email;
- document.getElementById("emailStatus").textContent=user.emailVerified?"Email verified":"Email not verified";
+
+ document.getElementById("emailStatus").textContent=
+  user.emailVerified?"Email verified":"Email not verified";
+
  document.getElementById("verifyNote").classList.toggle("hidden",user.emailVerified);
  document.getElementById("verifyBtn").classList.toggle("hidden",user.emailVerified);
  document.getElementById("orderForm").classList.toggle("hidden",!user.emailVerified);
- document.getElementById("adminArea").classList.toggle("hidden",!admin);
- try{
-  const snap=await getDoc(doc(db,"users",user.uid));
-  document.getElementById("customerName").textContent=snap.exists()?snap.data().name:"Customer";
-  if(admin){
-   await loadOrders();
-   await loadOpportunities();
-   await loadPayments();
-  }else{
-    await loadOrders();
-    await loadPayments();
-    await loadOpportunities();
 
+ document.getElementById("adminArea").classList.toggle("hidden",!admin);
+
+ try{
+
+  const snap=await getDoc(doc(db,"users",user.uid));
+
+  document.getElementById("customerName").textContent=
+   snap.exists()?snap.data().name:"Customer";
+
+  await loadPaymentSettings();
+  await loadOrders();
+  await loadPayments();
+  await loadOpportunities();
+
+  if(admin){
+   await loadPaymentSubmissions();
   }
- }catch(e){errorMessage(e);}
+
+ }catch(e){
+  errorMessage(e);
+ }
 }
 
+
+/* AUTHENTICATION LISTENER */
+
 onAuthStateChanged(auth,async user=>{
+
  if(!user){
-  currentUser=null;admin=false;
+
+  currentUser=null;
+  admin=false;
+  paymentNumber="";
+
   document.getElementById("authArea").classList.remove("hidden");
   document.getElementById("customerArea").classList.add("hidden");
   document.getElementById("adminArea").classList.add("hidden");
+
   return;
  }
+
  await updateDashboard(user);
+
 });
 
+
+/* SELECT SERVICE */
+
 window.chooseService=(service)=>{
+
  if(!currentUser){
   message("Please create an account or sign in before requesting a service.","error");
-  document.getElementById("account").scrollIntoView();return;
+  document.getElementById("account").scrollIntoView();
+  return;
  }
+
  if(!currentUser.emailVerified){
-  message("Please verify your email before submitting a service request.","error");return;
+  message("Please verify your email before submitting a service request.","error");
+  return;
  }
+
  document.getElementById("serviceChoice").value=service;
  document.getElementById("account").scrollIntoView({behavior:"smooth"});
+
 };
 
+
+/* SUBMIT SERVICE ORDER */
+
 window.submitOrder=async()=>{
+
  if(!currentUser||!currentUser.emailVerified){
-  message("Please sign in and verify your email first.","error");return;
+  message("Please sign in and verify your email first.","error");
+  return;
  }
+
  const service=document.getElementById("serviceChoice").value;
  const details=document.getElementById("serviceDetails").value.trim();
+
  if(!service||!details){
-  message("Choose a service and describe your request.","error");return;
+  message("Choose a service and describe your request.","error");
+  return;
  }
+
  try{
-  await addDoc(collection(db,"serviceOrders"),{
+
+  const orderRef=doc(collection(db,"serviceOrders"));
+
+  await setDoc(orderRef,{
    customerId:currentUser.uid,
    customerEmail:currentUser.email,
    service:service,
@@ -446,126 +789,559 @@ window.submitOrder=async()=>{
    status:"Received",
    createdAt:serverTimestamp()
   });
+
   document.getElementById("serviceDetails").value="";
-  message("Your service request has been submitted successfully.");
+
+  message("Your service request has been submitted. Your order reference is "+orderRef.id);
+
   await loadOrders();
- }catch(e){errorMessage(e);}
+
+ }catch(e){
+  errorMessage(e);
+ }
+
 };
 
-window.loadOrders=async()=>{
+
+/* LOAD M-PESA SETTINGS */
+
+async function loadPaymentSettings(){
+
  if(!currentUser)return;
+
  try{
+
+  const snap=await getDoc(doc(db,"paymentSettings","main"));
+
+  if(snap.exists()){
+
+   paymentNumber=snap.data().mpesaNumber||"";
+
+   if(admin){
+    document.getElementById("mpesaNumber").value=paymentNumber;
+   }
+
+  }else{
+
+   paymentNumber="";
+
+  }
+
+ }catch(e){
+  errorMessage(e);
+ }
+
+}
+
+
+/* SAVE M-PESA NUMBER - ADMIN ONLY */
+
+window.savePaymentSettings=async()=>{
+
+ if(!admin){
+  message("Administrator access required.","error");
+  return;
+ }
+
+ const number=document.getElementById("mpesaNumber").value.trim();
+
+ if(!/^(07|01)\d{8}$|^\+254[17]\d{8}$/.test(number)){
+  message("Enter a valid Kenyan M-Pesa number, e.g. 07XXXXXXXX.","error");
+  return;
+ }
+
+ try{
+
+  await setDoc(doc(db,"paymentSettings","main"),{
+   mpesaNumber:number,
+   updatedAt:serverTimestamp()
+  });
+
+  paymentNumber=number;
+
+  message("M-Pesa number saved successfully.");
+
+  await loadOrders();
+
+ }catch(e){
+  errorMessage(e);
+ }
+
+};
+
+
+/* LOAD SERVICE ORDERS */
+
+window.loadOrders=async()=>{
+
+ if(!currentUser)return;
+
+ try{
+
   let q;
+
   if(admin){
    q=collection(db,"serviceOrders");
   }else{
-   q=query(collection(db,"serviceOrders"),where("customerId","==",currentUser.uid));
+   q=query(
+    collection(db,"serviceOrders"),
+    where("customerId","==",currentUser.uid)
+   );
   }
+
   const snap=await getDocs(q);
+
   const html=snap.docs.map(d=>{
+
    const x=d.data();
-   return `<div class="list-item"><b>${safe(x.service)}</b><p>${safe(x.details)}</p><span class="status">${safe(x.status)}</span><p class="muted">${safe(x.customerEmail||"")}</p>${admin?`<button class="btn secondary" onclick="changeOrderStatus('${d.id}','In Progress')">In Progress</button> <button class="btn secondary" onclick="changeOrderStatus('${d.id}','Completed')">Completed</button>`:""}</div>`;
+
+   let paymentForm="";
+
+   if(!admin){
+
+    paymentForm=`
+     <div class="payment-box">
+      <b>💳 Pay for this order</b>
+      <p>Order reference: <b>${safe(d.id)}</b></p>
+      ${
+       paymentNumber
+       ? `<p>M-Pesa Number: <b>${safe(paymentNumber)}</b></p>
+          <p>Send your payment using M-Pesa, then enter your transaction details below.</p>`
+       : `<p class="muted">Payment number is not available yet. Please contact the administrator.</p>`
+      }
+
+      <label>Amount Paid (KSh)</label>
+      <input type="number" min="1" id="amount-${d.id}" placeholder="Enter amount">
+
+      <label>M-Pesa Transaction Code</label>
+      <input type="text" id="code-${d.id}" placeholder="Enter transaction code">
+
+      <button class="btn" onclick="submitPayment('${d.id}')">
+       Submit Payment for Verification
+      </button>
+     </div>
+    `;
+
+   }
+
+   return `
+    <div class="list-item">
+     <b>${safe(x.service)}</b>
+     <p>${safe(x.details)}</p>
+     <span class="status">${safe(x.status)}</span>
+     <p class="muted">${safe(x.customerEmail||"")}</p>
+     ${
+      admin
+      ? `<button class="btn secondary" onclick="changeOrderStatus('${d.id}','In Progress')">In Progress</button>
+         <button class="btn secondary" onclick="changeOrderStatus('${d.id}','Completed')">Completed</button>`
+      : paymentForm
+     }
+    </div>
+   `;
+
   }).join("")||"<p class='muted'>No orders found yet.</p>";
-  document.getElementById("myOrders").innerHTML=admin?html:html;
-  document.getElementById("allOrders").innerHTML=admin?html:"";
- }catch(e){errorMessage(e);}
+
+  document.getElementById("myOrders").innerHTML=admin
+   ?html
+   :html;
+
+  document.getElementById("allOrders").innerHTML=admin
+   ?html
+   :"";
+
+ }catch(e){
+  errorMessage(e);
+ }
+
 };
+
+
+/* CUSTOMER PAYMENT SUBMISSION */
+
+window.submitPayment=async(orderId)=>{
+
+ if(!currentUser||!currentUser.emailVerified){
+  message("Please sign in and verify your email first.","error");
+  return;
+ }
+
+ if(!paymentNumber){
+  message("The administrator has not added an M-Pesa number yet.","error");
+  return;
+ }
+
+ const amount=Number(document.getElementById("amount-"+orderId).value);
+ const transactionCode=document.getElementById("code-"+orderId).value.trim().toUpperCase();
+
+ if(!Number.isFinite(amount)||amount<=0){
+  message("Enter a valid payment amount.","error");
+  return;
+ }
+
+ if(!/^[A-Z0-9]{6,20}$/.test(transactionCode)){
+  message("Enter a valid M-Pesa transaction code.","error");
+  return;
+ }
+
+ try{
+
+  await addDoc(collection(db,"paymentSubmissions"),{
+   customerId:currentUser.uid,
+   orderId:orderId,
+   amount:amount,
+   transactionCode:transactionCode,
+   status:"Pending Verification",
+   createdAt:serverTimestamp()
+  });
+
+  document.getElementById("amount-"+orderId).value="";
+  document.getElementById("code-"+orderId).value="";
+
+  message("Payment details submitted. Your payment is waiting for administrator verification.");
+
+  await loadPayments();
+
+  if(admin){
+   await loadPaymentSubmissions();
+  }
+
+ }catch(e){
+  errorMessage(e);
+ }
+
+};
+
+
+/* ADMIN: LOAD CUSTOMER PAYMENT SUBMISSIONS */
+
+window.loadPaymentSubmissions=async()=>{
+
+ if(!admin)return;
+
+ try{
+
+  const snap=await getDocs(collection(db,"paymentSubmissions"));
+
+  const html=snap.docs.map(d=>{
+
+   const x=d.data();
+
+   return `
+    <div class="list-item">
+     <b>Transaction: ${safe(x.transactionCode)}</b>
+     <p>Customer UID: ${safe(x.customerId)}</p>
+     <p>Order: ${safe(x.orderId)}</p>
+     <p>Amount: KSh ${Number(x.amount||0).toLocaleString()}</p>
+     <span class="status">${safe(x.status)}</span>
+     ${
+      x.status==="Pending Verification"
+      ? `<p>
+          <button class="btn" onclick="reviewPayment('${d.id}','Confirmed')">Confirm Payment</button>
+          <button class="btn danger" onclick="reviewPayment('${d.id}','Rejected')">Reject Payment</button>
+         </p>`
+      :""
+     }
+    </div>
+   `;
+
+  }).join("")||"<p class='muted'>No customer payment submissions yet.</p>";
+
+  document.getElementById("paymentSubmissions").innerHTML=html;
+
+ }catch(e){
+  errorMessage(e);
+ }
+
+};
+
+
+/* ADMIN: CONFIRM OR REJECT PAYMENT */
+
+window.reviewPayment=async(id,status)=>{
+
+ if(!admin){
+  message("Administrator access required.","error");
+  return;
+ }
+
+ if(status!=="Confirmed"&&status!=="Rejected")return;
+
+ const confirmation=status==="Confirmed"
+  ?"Confirm that you have checked this transaction in your M-Pesa messages or statement?"
+  :"Reject this payment submission?";
+
+ if(!window.confirm(confirmation))return;
+
+ try{
+
+  await updateDoc(doc(db,"paymentSubmissions",id),{
+   status:status,
+   reviewedAt:serverTimestamp(),
+   reviewedBy:currentUser.uid
+  });
+
+  message("Payment status updated to "+status+".");
+
+  await loadPaymentSubmissions();
+  await loadPayments();
+
+ }catch(e){
+  errorMessage(e);
+ }
+
+};
+
+
+/* UPDATE ORDER STATUS */
 
 window.changeOrderStatus=async(id,status)=>{
+
  if(!admin)return;
+
  try{
-  await updateDoc(doc(db,"serviceOrders",id),{status:status});
+
+  await updateDoc(doc(db,"serviceOrders",id),{
+   status:status
+  });
+
   message("Order status updated.");
+
   await loadOrders();
- }catch(e){errorMessage(e);}
+
+ }catch(e){
+  errorMessage(e);
+ }
+
 };
 
+
+/* PUBLISH OPPORTUNITY */
+
 window.publishOpportunity=async()=>{
- if(!admin){message("Administrator access required.","error");return;}
+
+ if(!admin){
+  message("Administrator access required.","error");
+  return;
+ }
+
  const title=document.getElementById("oppTitle").value.trim();
  const description=document.getElementById("oppDescription").value.trim();
  const link=document.getElementById("oppLink").value.trim();
- if(!title||!description){message("Enter an opportunity title and description.","error");return;}
- if(link&&!/^https:\/\/.+/i.test(link)){message("Use a valid HTTPS link.","error");return;}
+
+ if(!title||!description){
+  message("Enter an opportunity title and description.","error");
+  return;
+ }
+
+ if(link&&!/^https:\/\/.+/i.test(link)){
+  message("Use a valid HTTPS link.","error");
+  return;
+ }
+
  try{
+
   await addDoc(collection(db,"opportunities"),{
-   title,description,link,createdAt:serverTimestamp(),
+   title,
+   description,
+   link,
+   createdAt:serverTimestamp(),
    publishedBy:currentUser.uid
   });
+
   document.getElementById("oppTitle").value="";
   document.getElementById("oppDescription").value="";
   document.getElementById("oppLink").value="";
+
   message("Opportunity published.");
+
   await loadOpportunities();
- }catch(e){errorMessage(e);}
+
+ }catch(e){
+  errorMessage(e);
+ }
+
 };
+
+
+/* LOAD OPPORTUNITIES */
 
 async function loadOpportunities(){
+
  const snap=await getDocs(collection(db,"opportunities"));
+
  const docs=snap.docs;
- document.getElementById("adminOpportunities").innerHTML=docs.map(d=>
- `<div class="list-item"><b>${safe(d.data().title)}</b><p>${safe(d.data().description)}</p><button class="btn danger" onclick="deleteOpportunity('${d.id}')">Delete</button></div>`
- ).join("")||"<p class='muted'>No published opportunities.</p>";
- document.getElementById("opportunityList").innerHTML=docs.map(d=>{
- const x=d.data();
- return `<div class="card"><div class="emoji">💰</div><h3>${safe(x.title)}</h3><p>${safe(x.description)}</p>${x.link?`<p><a href="${safe(x.link)}" target="_blank" rel="noopener">View opportunity ↗</a></p>`:""}</div>`;
- }).join("")||"<p class='muted'>New opportunities will appear here.</p>";
+
+ document.getElementById("adminOpportunities").innerHTML=
+  docs.map(d=>`
+   <div class="list-item">
+    <b>${safe(d.data().title)}</b>
+    <p>${safe(d.data().description)}</p>
+    <button class="btn danger" onclick="deleteOpportunity('${d.id}')">Delete</button>
+   </div>
+  `).join("")||"<p class='muted'>No published opportunities.</p>";
+
+ document.getElementById("opportunityList").innerHTML=
+  docs.map(d=>{
+
+   const x=d.data();
+
+   return `
+    <div class="card">
+     <div class="emoji">💰</div>
+     <h3>${safe(x.title)}</h3>
+     <p>${safe(x.description)}</p>
+     ${
+      x.link
+      ? `<p><a href="${safe(x.link)}" target="_blank" rel="noopener">View opportunity ↗</a></p>`
+      :""
+     }
+    </div>
+   `;
+
+  }).join("")||"<p class='muted'>New opportunities will appear here.</p>";
+
 }
 
+
+/* DELETE OPPORTUNITY */
+
 window.deleteOpportunity=async(id)=>{
+
  if(!admin)return;
+
+ if(!window.confirm("Delete this opportunity?"))return;
+
  try{
-  const {deleteDoc}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");
+
   await deleteDoc(doc(db,"opportunities",id));
+
   message("Opportunity deleted.");
+
   await loadOpportunities();
- }catch(e){errorMessage(e);}
+
+ }catch(e){
+  errorMessage(e);
+ }
+
 };
 
+
+/* ADMIN: RECORD PAYMENT MANUALLY */
+
 window.recordPayment=async()=>{
- if(!admin){message("Administrator access required.","error");return;}
+
+ if(!admin){
+  message("Administrator access required.","error");
+  return;
+ }
+
  const customerId=document.getElementById("payCustomer").value.trim();
  const amount=Number(document.getElementById("payAmount").value);
  const reference=document.getElementById("payReference").value.trim();
+
  if(!customerId||!Number.isFinite(amount)||amount<=0||!reference){
-  message("Enter a customer UID, valid amount and transaction reference.","error");return;
+  message("Enter a customer UID, valid amount and transaction reference.","error");
+  return;
  }
+
  try{
+
   await addDoc(collection(db,"payments"),{
-   customerId,amount,currency:"KES",reference,
+   customerId,
+   amount,
+   currency:"KES",
+   reference,
    status:"Manually recorded - not independently verified",
    createdAt:serverTimestamp()
   });
+
   message("Payment record saved. Remember to verify the transaction independently.");
+
   document.getElementById("payCustomer").value="";
   document.getElementById("payAmount").value="";
   document.getElementById("payReference").value="";
+
   await loadPayments();
- }catch(e){errorMessage(e);}
+
+ }catch(e){
+  errorMessage(e);
+ }
+
 };
+
+
+/* LOAD PAYMENT RECORDS AND SUBMISSIONS */
 
 window.loadPayments=async()=>{
+
  if(!currentUser)return;
+
  try{
-  const q=admin?collection(db,"payments"):
-   query(collection(db,"payments"),where("customerId","==",currentUser.uid));
-  const snap=await getDocs(q);
-  const html=snap.docs.map(d=>{
+
+  const oldPaymentsQuery=admin
+   ?collection(db,"payments")
+   :query(collection(db,"payments"),where("customerId","==",currentUser.uid));
+
+  const submissionQuery=admin
+   ?collection(db,"paymentSubmissions")
+   :query(collection(db,"paymentSubmissions"),where("customerId","==",currentUser.uid));
+
+  const [oldSnap,submissionSnap]=await Promise.all([
+   getDocs(oldPaymentsQuery),
+   getDocs(submissionQuery)
+  ]);
+
+  let records=[];
+
+  oldSnap.docs.forEach(d=>{
+
    const x=d.data();
-   return `<div class="list-item"><b>KSh ${Number(x.amount).toLocaleString()}</b><p>Reference: ${safe(x.reference)}</p><span class="status">${safe(x.status)}</span></div>`;
-  }).join("")||"<p class='muted'>No payment records found.</p>";
+
+   records.push(`
+    <div class="list-item">
+     <b>KSh ${Number(x.amount).toLocaleString()}</b>
+     <p>Reference: ${safe(x.reference)}</p>
+     <span class="status">${safe(x.status)}</span>
+    </div>
+   `);
+
+  });
+
+  submissionSnap.docs.forEach(d=>{
+
+   const x=d.data();
+
+   records.push(`
+    <div class="list-item">
+     <b>KSh ${Number(x.amount||0).toLocaleString()}</b>
+     <p>Transaction: ${safe(x.transactionCode)}</p>
+     <p>Order: ${safe(x.orderId)}</p>
+     <span class="status">${safe(x.status)}</span>
+    </div>
+   `);
+
+  });
+
+  const html=records.join("")||
+   "<p class='muted'>No payment records found.</p>";
+
   document.getElementById("myPayments").innerHTML=html;
-  if(admin)document.getElementById("allPayments").innerHTML=html;
- }catch(e){errorMessage(e);}
+
+  if(admin){
+   document.getElementById("allPayments").innerHTML=html;
+  }
+
+ }catch(e){
+  errorMessage(e);
+ }
+
 };
 
-function safe(value){
- return String(value??"").replace(/[&<>"']/g,c=>({
-  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
- })[c]);
-}
+
+/* FOOTER YEAR */
 
 document.getElementById("year").textContent=new Date().getFullYear();
+
 </script>
 </body>
 </html>
